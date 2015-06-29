@@ -18,11 +18,33 @@ Used to check if the input is as expected.
 ## Text
 ```php
 new dpdConfiguration( array(
-  "label" => "DelisID"
-  ,"name" => "delis_id" 
+  "label" => "Username"
+  ,"name" => "acme_username" 
   ,"type" => "text"
   ,"validate" => function($var){return (is_string($var) && strlen($var) == 8);}
 ));
 ```
+is meant to create something like  
+```html
+<label for="acme_username">Username</label>
+<input type="text" name="ACME[acme_username]" id="acme_username">
+```  
+Upon submitting the value the validate function checks if the value is correct, otherwise throws an error.  
+
+## Password
+```php
+new dpdConfiguration( array(
+  "label" => "Password"
+  ,"name" => "acme_password" 
+  ,"type" => "password"
+  ,"validate" => function($var){return (strlen($var) == 12);}
+));
+```
+is meant to create something like  
+```html
+<label for="acme_username">Username</label>
+<input type="password" name="ACME[acme_password]" id="acme_password">
+```  
+
 
 WORK IN PROGRESS ...
