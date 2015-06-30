@@ -17,7 +17,7 @@ Used to check if the input is as expected.
 # Examples
    |   |   |  
 ---|---|---|    
-[[checkbox|### checkbox]] | [[image|### image]] | [[tel|### tel]]  
+[checkbox](### checkbox) | [[image|### image]] | [[tel|### tel]]  
 [[color|### color]] | [[month|### month]] | [[text|### text]]   
 [[date|### date]] | [[number|### number]] | [[time|### time]]  
 [[datetime|### datetime]] | [[password|### password]] | [[url|### url]]   
