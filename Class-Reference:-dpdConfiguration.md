@@ -17,29 +17,29 @@ Used to check if the input is as expected.
 # Examples
    |   |   |  
 ---|---|---|    
-[checkbox](### checkbox) | [[image|### image]] | [[tel|### tel]]  
-[[color|### color]] | [[month|### month]] | [[text|### text]]   
-[[date|### date]] | [[number|### number]] | [[time|### time]]  
-[[datetime|### datetime]] | [[password|### password]] | [[url|### url]]   
-[[datetime-local|### datetime-local]] | [[radio|### radio]] | [[week|### week]]    
-[[email|### email]] | [[range|### range]] |  
-[[file|### file]] | [[search|### search]] |  
-[[hidden|### hidden]] | [[select|## select]] |   
+[checkbox](###checkbox) | [[image|###image]] | [[tel|###tel]]  
+[[color|###color]] | [[month|###month]] | [[text|###text]]   
+[[date|###date]] | [[number|###number]] | [[time|###time]]  
+[[datetime|###datetime]] | [[password|###password]] | [[url|###url]]   
+[[datetime-local|###datetime-local]] | [[radio|###radio]] | [[week|###week]]    
+[[email|###email]] | [[range|###range]] |  
+[[file|###file]] | [[search|###search]] |  
+[[hidden|###hidden]] | [[select|##select]] |   
 
 
-## input
-### checkbox
-### color
-### date 
-### datetime 
-### datetime-local 
-### email 
-### file
-### hidden
-### image
-### month 
-### number
-### password
+##input
+###checkbox
+###color
+###date 
+###datetime 
+###datetime-local 
+###email 
+###file
+###hidden
+###image
+###month 
+###number
+###password
 ```php
 new dpdConfiguration( array(
   "label" => "Password"
@@ -54,7 +54,7 @@ is meant to create something like
 <input type="password" name="ACME[acme_password]" id="acme_password">
 ```
   
-### radio
+###radio
 ```php
 $result[] = new dpdConfiguration( array(
   "label" => "Live Server"
@@ -81,13 +81,13 @@ is meant to create something like
 <input type="radio" name="ACME[live_server]" value="1">On<br>
 <input type="radio" name="ACME[live_server]" value="0">Off<br>
 ```  
-### range
+###range
 
-### search
+###search
 
-### tel
+###tel
 
-### text
+###text
 ```php
 new dpdConfiguration( array(
   "label" => "Username"
@@ -103,11 +103,11 @@ is meant to create something like
 ```  
 Upon submitting the value the validate function checks if the value is correct, otherwise throws an error.  
 
-### time 
-### url
-### week 
+###time 
+###url
+###week 
 
-## Select
+##Select
 ```php
 $result[] = new dpdConfiguration( array(
   "label" => "Country"
