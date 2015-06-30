@@ -17,14 +17,14 @@ Used to check if the input is as expected.
 # Examples
    |   |   |  
 ---|---|---|    
-[checkbox](###checkbox) | [[image|###image]] | [[tel|###tel]]  
-[[color|###color]] | [[month|###month]] | [[text|###text]]   
-[[date|###date]] | [[number|###number]] | [[time|###time]]  
-[[datetime|###datetime]] | [[password|###password]] | [[url|###url]]   
-[[datetime-local|###datetime-local]] | [[radio|###radio]] | [[week|###week]]    
-[[email|###email]] | [[range|###range]] |  
-[[file|###file]] | [[search|###search]] |  
-[[hidden|###hidden]] | [[select|##select]] |   
+[checkbox](#checkbox) | [[image##image]] | [[tel|#tel]]  
+[[color|#color]] | [[month|#month]] | [[text|#text]]   
+[[date|#date]] | [[number|#number]] | [[time|#time]]  
+[[datetime|#datetime]] | [[password|#password]] | [[url|#url]]   
+[[datetime-local|#datetime-local]] | [[radio|#radio]] | [[week|#week]]    
+[[email|#email]] | [[range|#range]] |  
+[[file|#file]] | [[search|#search]] |  
+[[hidden|#hidden]] | [[select|#select]] |   
 
 
 ##input
