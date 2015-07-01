@@ -6,3 +6,4 @@ Getting Started
 Class Reference  
 * [dpdConfiguration](wiki/Class-Reference:-dpdConfiguration)  
 * [dpdSerivce](wiki/Class-Reference:-dpdService)  
+* [dpdShop](wiki/Class-Reference:-dpdShop)  
