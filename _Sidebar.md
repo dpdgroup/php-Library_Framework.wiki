@@ -1,4 +1,4 @@
-[Home](wiki)   
+[Home](https://github.com/dpdgroup/php-Library_Framework/wiki)   
 
 Getting Started   
 * [Create your own library](wiki/Creating-your-own-library)  
