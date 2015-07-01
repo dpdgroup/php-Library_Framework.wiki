@@ -31,5 +31,18 @@ Same day delivery
 * **express**  
 Express delivery
 
-Your library doesn't need to provide all of them.
+Your library doesn't need to provide all of them.  
 
+# Examples
+## Classic
+```php
+new dpdService( array(
+  "parentId" => self::UID
+  ,"label" => "Home Delivery"
+  ,"description" => "Get your parcel delivered at your place."
+  ,"name" => "home_predict" 
+  ,"type" => dpdService::classic
+  // We want to make sure that the email address is set for this delivery option, before generating a label.
+  ,"validate" => function($order){return !empty($order->receiver->email);} 
+));
+```
