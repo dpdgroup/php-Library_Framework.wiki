@@ -1,10 +1,10 @@
 [Home](https://github.com/dpdgroup/php-Library_Framework/wiki)   
 
 Getting Started   
-* [Using TSF](wiki/Getting-Started:-Using-TSF)   
-* [Create your own library](wiki/Creating-your-own-library)  
+* [Using TSF](https://github.com/dpdgroup/php-Library_Framework/wiki/Getting-Started-Using-TSF)   
+* [Create your own library](https://github.com/dpdgroup/php-Library_Framework/wiki/Getting-Started:-Creating-your-own-library)  
 
 Class Reference  
-* [dpdConfiguration](wiki/Class-Reference:-dpdConfiguration)  
-* [dpdSerivce](wiki/Class-Reference:-dpdService)  
-* [dpdShop](wiki/Class-Reference:-dpdShop)  
+* [dpdConfiguration](https://github.com/dpdgroup/php-Library_Framework/wiki/Class-Reference:-dpdConfiguration)  
+* [dpdSerivce](https://github.com/dpdgroup/php-Library_Framework/wiki/Class-Reference:-dpdService)  
+* [dpdShop](https://github.com/dpdgroup/php-Library_Framework/wiki/Class-Reference:-dpdShop)  
