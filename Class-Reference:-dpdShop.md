@@ -17,6 +17,8 @@ An array containing dpdShopHours object defining when the shop is open.
 A dpdShopLogo object that will be used to display the shop on a map or ...
 * **image_url**  
 An url pointing to an image of the shop (preferable **https**)
+* **services**
+An array containing the possible services listed below.
 
 # Possible Services  
 * **pickup**  
@@ -65,6 +67,9 @@ $myShop = new dpdShop(array(
   ))
   ,"business_hours" => $shopHours 
   ,"logo" => $pickupLogo
+  ,"services" => array(
+    dpdShop::offline  
+  )
 ));
 
 // Add a single service to the shop
