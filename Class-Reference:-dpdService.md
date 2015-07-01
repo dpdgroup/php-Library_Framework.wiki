@@ -46,3 +46,27 @@ new dpdService( array(
   ,"validate" => function($order){return !empty($order->receiver->email);} 
 ));
 ```
+## Express
+```php
+new dpdService( array(
+  "parentId" => self::UID
+  ,"label" => "Express"
+  ,"description" => "Get your parcel delivered at your place. Garanteed before 12 o'clock"
+  ,"name" => "express" 
+  ,"type" => dpdService::express
+  ,"validate" => function($order){
+    return delicomWebServiceLibrary::isExpressPossible($order->sender->location, $order->receiver->location);
+  } 
+));
+```
+## Parcelshop
+```php
+new dpdService( array(
+  "parentId" => self::UID
+  ,"label" => "Pickup"
+  ,"description" => "Can't be home? Pick up your parcel in a Pickup store near you."
+  ,"name" => "pickup" 
+  ,"type" => dpdService::pickup
+  ,"validate" => function($order){ return true; } 
+));
+```
