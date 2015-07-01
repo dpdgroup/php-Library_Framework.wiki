@@ -8,3 +8,5 @@ Class Reference
 * [dpdConfiguration](https://github.com/dpdgroup/php-Library_Framework/wiki/Class-Reference:-dpdConfiguration)  
 * [dpdSerivce](https://github.com/dpdgroup/php-Library_Framework/wiki/Class-Reference:-dpdService)  
 * [dpdShop](https://github.com/dpdgroup/php-Library_Framework/wiki/Class-Reference:-dpdShop)  
+* [dpdShopHours](https://github.com/dpdgroup/php-Library_Framework/wiki/Class-Reference:-dpdShopHours)  
+* [dpdShopLogo](https://github.com/dpdgroup/php-Library_Framework/wiki/Class-Reference:-dpdShopLogo)  
