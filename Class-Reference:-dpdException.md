@@ -1,0 +1,2 @@
+At this time the dpdException object is just a shell around the default php [Exception](http://php.net/manual/en/exception.construct.php) object.  
+In the future this object could be used to log errors remotely, so we can get a view on problems much quicker.  
