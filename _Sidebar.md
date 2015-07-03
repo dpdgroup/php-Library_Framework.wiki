@@ -7,6 +7,7 @@ Getting Started
 Class Reference  
 * [dpdConfiguration](https://github.com/dpdgroup/php-Library_Framework/wiki/Class-Reference:-dpdConfiguration)  
 * [dpdContact](https://github.com/dpdgroup/php-Library_Framework/wiki/Class-Reference:-dpdContact)  
+* [dpdEvent](https://github.com/dpdgroup/php-Library_Framework/wiki/Class-Reference:-dpdEvent)  
 * [dpdLocation](https://github.com/dpdgroup/php-Library_Framework/wiki/Class-Reference:-dpdLocation)  
 * [dpdSerivce](https://github.com/dpdgroup/php-Library_Framework/wiki/Class-Reference:-dpdService)  
 * [dpdShop](https://github.com/dpdgroup/php-Library_Framework/wiki/Class-Reference:-dpdShop)  
