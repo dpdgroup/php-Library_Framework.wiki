@@ -3,6 +3,8 @@ A dpdConfiguration object describes a field that has to be set by the front-end 
 It exists of:
 * A **label**  
 Human readable label that is placed around the input field
+* A **hint**  
+Human readable description that is placed around the input field
 * A **name** (required)  
 Identification of the field (think html forms)
 * A **type**  
