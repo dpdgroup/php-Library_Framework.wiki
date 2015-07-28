@@ -58,17 +58,16 @@ is meant to create something like
 ```php
 $result[] = new dpdConfiguration( array(
   "label" => "Live Server"
+  ,"name" => "live_server" 
   ,"type" => "label"
   ,"children" => array(
     new dpdConfiguration( array(
       "label" => "Yes"
-      ,"name" => "live_server" 
       ,"type" => "radio"
       ,"value" => "1"
     ))
     ,new dpdConfiguration( array(
       "label" => "No"
-      ,"name" => "live_server" 
       ,"type" => "radio"
       ,"value" => "0"
     ))
