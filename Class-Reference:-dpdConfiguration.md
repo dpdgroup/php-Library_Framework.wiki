@@ -59,16 +59,16 @@ is meant to create something like
 $result[] = new dpdConfiguration( array(
   "label" => "Live Server"
   ,"name" => "live_server" 
-  ,"type" => "label"
+  ,"type" => "radio"
   ,"children" => array(
     new dpdConfiguration( array(
       "label" => "Yes"
-      ,"type" => "radio"
+      ,"type" => "option"
       ,"value" => "1"
     ))
     ,new dpdConfiguration( array(
       "label" => "No"
-      ,"type" => "radio"
+      ,"type" => "option"
       ,"value" => "0"
     ))
   )
